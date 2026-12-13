@@ -1,0 +1,10 @@
+{
+  "name": "Aqua Place BD",
+  "short_name": "Aqua Place",
+  "description": "Aquarium, ornamental fish, pet products and home decor",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071b20",
+  "theme_color": "#071b20",
+  "icons": []
+}
