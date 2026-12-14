@@ -1,44 +1,54 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071b20">
-  <meta name="description" content="Aqua Place BD — Aquarium, ornamental fish, pet products and home decor in Noakhali.">
-  <title>Aqua Place BD | Aquarium & Pet Shop</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script defer src="app.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aqua Place BD</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#home"><span class="brand-mark">A</span><span>AQUA <b>PLACE BD</b><small>Aquarium • Pets • Lifestyle</small></span></a>
-    <nav><a href="#home">হোম</a><a href="#products">পণ্য</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a></nav>
-  </header>
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">WELCOME TO AQUA PLACE BD</p>
-        <h1>আপনার পছন্দের <span>অ্যাকোয়ারিয়াম</span> ও পেট শপ</h1>
-        <p>অর্নামেন্টাল ফিশ, অ্যাকোয়ারিয়াম অ্যাক্সেসরিজ, ক্যাট ফুড, পেট প্রোডাক্ট ও হোম ডেকর—সব এক জায়গায়।</p>
-        <a class="cta" href="#products">পণ্য দেখুন <span>↗</span></a>
-      </div>
-      <div class="hero-art" aria-label="Aquarium illustration"><div class="bubble b1"></div><div class="bubble b2"></div><div class="fish">🐠</div><div class="plant">♣</div><div class="waterline"></div></div>
-    </section>
-    <section class="section" id="products">
-      <div class="section-heading"><p class="eyebrow">OUR COLLECTION</p><h2>আমাদের পণ্য</h2><p>দোকানে পাওয়া যায় এমন জনপ্রিয় ক্যাটাগরি</p></div>
-      <div class="categories">
-        <article class="category"><span>🐟</span><h3>অর্নামেন্টাল ফিশ</h3><p>Guppy, Molly, Betta, Goldfish সহ নানা রঙের মাছ।</p></article>
-        <article class="category"><span>🫧</span><h3>অ্যাকোয়ারিয়াম অ্যাক্সেসরিজ</h3><p>ট্যাংক, ফিল্টার, লাইট, পাম্প ও প্রয়োজনীয় সরঞ্জাম।</p></article>
-        <article class="category"><span>🐾</span><h3>ক্যাট ফুড ও পেট আইটেম</h3><p>বিড়ালের খাবার এবং প্রয়োজনীয় পেট প্রোডাক্ট।</p></article>
-        <article class="category"><span>🏡</span><h3>হোম ডেকর</h3><p>শো-পিস, ফুলদানি ও ঘর সাজানোর সামগ্রী।</p></article>
-      </div>
-      <div class="product-note" id="product-status">নতুন পণ্যের তথ্য জানতে আমাদের সঙ্গে যোগাযোগ করুন।</div>
-    </section>
-    <section class="about section" id="about"><p class="eyebrow">ABOUT US</p><h2>Aqua Place BD</h2><p>আপনার অ্যাকোয়ারিয়াম ও পেট-সংক্রান্ত পণ্যের বিশ্বস্ত ঠিকানা। মানসম্মত পণ্য ও আন্তরিক সেবা দেওয়াই আমাদের লক্ষ্য।</p></section>
-    <section class="contact section" id="contact"><p class="eyebrow">GET IN TOUCH</p><h2>দোকানে চলে আসুন</h2><p>📍 উত্তর সোনাপুর, সদর, নোয়াখালী</p><p>📞 <a href="tel:01972524062">01972524062</a> · <a href="tel:01887726258">01887726258</a></p><a class="cta" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook-এ যোগাযোগ করুন ↗</a></section>
-  </main>
-  <footer>© <span id="year"></span> Aqua Place BD. সর্বস্বত্ব সংরক্ষিত।</footer>
+<header>
+<h1>Aqua Place BD</h1>
+<p>Your Trusted Aquarium & Pet Shop</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#fish">Fish</a>
+<a href="#pet">Pet Food</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<h2>স্বাগতম Aqua Place BD তে</h2>
+<p>নোয়াখালীর বিশ্বস্ত Aquarium ও Pet Shop। এখানে পাবেন বিভিন্ন প্রজাতির শো ফিশ, মাছের খাবার এবং একুরিয়ামের প্রয়োজনীয় সামগ্রী।</p>
+</section>
+
+<section id="fish">
+<h2>🐟 আমাদের মাছ</h2>
+<div class="cards">
+<div>Guppy Fish</div>
+<div>Molly Fish</div>
+<div>Betta Fish</div>
+<div>Angel Fish</div>
+<div>Gold Fish</div>
+</div>
+</section>
+
+<section id="pet">
+<h2>🐱 Pet Food & Accessories</h2>
+<p>Cat Food, Fish Food এবং Aquarium Accessories পাওয়া যায়।</p>
+</section>
+
+<section id="contact">
+<h2>যোগাযোগ</h2>
+<p>📞 01318821790</p>
+<p>📞 01887726258</p>
+<p>📍 আহমদিয়া স্কুল মোড়, উত্তর সোনাপুর, সদর, নোয়াখালি</p>
+</section>
+
+<footer>
+<p>© Aqua Place BD - All Rights Reserved</p>
+</footer>
 </body>
 </html>
